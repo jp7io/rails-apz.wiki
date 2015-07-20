@@ -90,7 +90,7 @@ nano app/views/articles/index.html.erb;nano app/views/authors/index.html.erb
 ```erb
 <table class="table">
 <%= link_to 'New Author', new_author_path, class: 'btn btn-primary' %>
-<%= link_to 'New Articles', new_articles_path, class: 'btn btn-primary' %>
+<%= link_to 'New Articles', new_article_path, class: 'btn btn-primary' %>
 ```
 
 ```bash
