@@ -1,6 +1,6 @@
 ## Deploy and Monitoring
 
-##### Change database to Postgres
+##### Change database to Postgres replacing sqlite3 with pg
 
 ```bash
 nano Gemfile
