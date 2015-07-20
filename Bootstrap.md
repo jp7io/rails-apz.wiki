@@ -113,7 +113,7 @@ nano app/views/layouts/_flash.html.erb
 <% end %>
 ```
 
-##### Replace Rails default notice tag from index and show views
+##### Replace Rails default notice tag with flash from index and show views
 
 ```bash
 nano app/views/articles/index.html.erb; \
@@ -124,7 +124,7 @@ nano app/views/authors/show.html.erb
 
 ```erb
 <%= render 'layouts/flash' %>
-<p id="notice"><%= notice %></p>
+<!-- <p id="notice"><%= notice %></p> -->
 ```
 
 ##### Open forms in the browser to check the results
