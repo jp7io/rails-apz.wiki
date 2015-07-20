@@ -113,7 +113,7 @@ nano app/views/layouts/_flash.html.erb
 <% end %>
 ```
 
-##### Replace Rails default notice tag from index and show views (TODO: check listener parser)
+##### Replace Rails default notice tag from index and show views
 
 ```bash
 nano app/views/articles/index.html.erb; \
