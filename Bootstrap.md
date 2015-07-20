@@ -101,7 +101,7 @@ nano app/views/articles/_form.html.erb;nano app/views/authors/_form.html.erb
 <%= f.button :submit, class: 'btn btn-primary' %>
 ```
 
-##### Replace Rails default notice tag from index views (TODO: check listener parser)
+##### Create partial to show flash messages
 
 ```bash
 nano app/views/layouts/_flash.html.erb
@@ -113,8 +113,13 @@ nano app/views/layouts/_flash.html.erb
 <% end %>
 ```
 
+##### Replace Rails default notice tag from index and show views (TODO: check listener parser)
+
 ```bash
-nano app/views/articles/index.html.erb;nano app/views/authors/index.html.erb
+nano app/views/articles/index.html.erb; \
+nano app/views/articles/show.html.erb;  \
+nano app/views/authors/index.html.erb;  \
+nano app/views/authors/show.html.erb
 ```
 
 ```erb
