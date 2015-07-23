@@ -135,3 +135,5 @@ open http://localhost:3000/articles
 git add .
 git commit -m "Add authors and associations"
 ```
+
+##### Next step: [SimpleForm](https://github.com/jp7internet/rails-apz/wiki/SimpleForm)

@@ -179,3 +179,5 @@ open http://localhost:3000
 git add .
 git commit -m "Add cached external content"
 ```
+
+##### Next step: [Tests](https://github.com/jp7internet/rails-apz/wiki/Tests)

@@ -66,3 +66,5 @@ open http://localhost:3000/articles/1/recommendations/new
 git add .
 git commit -m "Add recaptcha"
 ```
+
+##### Next step: [Async External Content](https://github.com/jp7internet/rails-apz/wiki/Asynchronous-External-Content)

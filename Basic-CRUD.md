@@ -107,3 +107,5 @@ curl -H "Accept: application/json" \
 git add .
 git commit -m "Add articles CRUD files"
 ```
+
+##### Next step: [Associations](https://github.com/jp7internet/rails-apz/wiki/Associations)

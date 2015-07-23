@@ -134,3 +134,5 @@ rake test test
 git add .
 git commit -m "Add basic tests"
 ```
+
+##### Next step: [Continuous Integration](https://github.com/jp7internet/rails-apz/wiki/Continuous-Integration)

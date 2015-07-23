@@ -143,3 +143,5 @@ open http://localhost:3000/articles/new
 git add .
 git commit -m "Add Bootstrap"
 ```
+
+##### Next step: [Ajax CRUD](https://github.com/jp7internet/rails-apz/wiki/Ajax-CRUD)

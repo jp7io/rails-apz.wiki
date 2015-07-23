@@ -183,3 +183,5 @@ heroku restart
 ```bash
 heroku addons:open papertrail
 ```
+
+##### Next step: [Update README](https://github.com/jp7internet/rails-apz/wiki/Update-README)

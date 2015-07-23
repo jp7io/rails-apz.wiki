@@ -156,3 +156,5 @@ open http://localhost:3000/articles/1/recommendations/new
 git add .
 git commit -m "Add email controllers and views"
 ```
+
+##### Next step: [Captcha](https://github.com/jp7internet/rails-apz/wiki/Captcha)

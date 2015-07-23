@@ -37,3 +37,5 @@ git init
 git add .
 git commit -m "Basic Rails app files"
 ```
+
+##### Next step: [Basic CRUD](https://github.com/jp7internet/rails-apz/wiki/Basic-CRUD)

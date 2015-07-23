@@ -112,3 +112,5 @@ open http://localhost:3000/articles
 git add .
 git commit -m "Add ajax CRUD to insert articles"
 ```
+
+##### Next step: [Send Email](https://github.com/jp7internet/rails-apz/wiki/Send-Email)

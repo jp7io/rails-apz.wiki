@@ -91,3 +91,5 @@ open http://localhost:3000/sidekiq
 git add .
 git commit -m "Add Sidekiq to send messages using queues"
 ```
+
+##### Next step: [Email Controller and Views](https://github.com/jp7internet/rails-apz/wiki/Send-Email-Controller-and-Views)

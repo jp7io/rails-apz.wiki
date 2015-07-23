@@ -53,3 +53,5 @@ open http://localhost:3000/authors/new
 git add .
 git commit -m "Add SimpleForm"
 ```
+
+##### Next step: [Bootstrap](https://github.com/jp7internet/rails-apz/wiki/Bootstrap)

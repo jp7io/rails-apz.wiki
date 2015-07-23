@@ -107,3 +107,5 @@ ArticleMailer.recommend(Article.first, 'jp@jp7.com.br').deliver_now
 git add .
 git commit -m "Add mailer to recommend article"
 ```
+
+##### Next step: [Jobs Queue](https://github.com/jp7internet/rails-apz/wiki/Jobs-Queue)

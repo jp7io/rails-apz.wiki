@@ -55,3 +55,5 @@ open http://localhost:3000
 git add .
 git commit -m "Add asynchronous external content"
 ```
+
+##### Next step: [Cached External Content](https://github.com/jp7internet/rails-apz/wiki/Cached-External-Content)

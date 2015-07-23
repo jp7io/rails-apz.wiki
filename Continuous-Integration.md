@@ -119,3 +119,5 @@ travis whatsup
 ##### Check the results and if code coverage report was sent
 
 ![Travis Send Coverage](https://raw.githubusercontent.com/wiki/jp7internet/rails-apz/images/travis-send-coverage.png)
+
+##### Next step: [Deploy and Monitoring](https://github.com/jp7internet/rails-apz/wiki/Deploy-and-Monitoring)
