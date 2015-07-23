@@ -75,16 +75,17 @@ open https://www.google.com/recaptcha/admin#list
 ##### Set ENV variables to Heroku
 
 ```bash
-heroku config:set HOST_NAME=$HOST_NAME_HEROKU
-heroku config:set SMTP_HOST=$SMTP_HOST
-heroku config:set SMTP_PORT=$SMTP_PORT
-heroku config:set SMTP_USER=$SMTP_USER
-heroku config:set SMTP_PASS=$SMTP_PASS
-heroku config:set RECAPTCHA_PUBLIC_KEY=$RECAPTCHA_PUBLIC_KEY
-heroku config:set RECAPTCHA_PRIVATE_KEY=$RECAPTCHA_PRIVATE_KEY
+heroku config:set \
+       HOST_NAME=$HOST_NAME_HEROKU \
+       SMTP_HOST=$SMTP_HOST \
+       SMTP_PORT=$SMTP_PORT \
+       SMTP_USER=$SMTP_USER \
+       SMTP_PASS=$SMTP_PASS \
+       RECAPTCHA_PUBLIC_KEY=$RECAPTCHA_PUBLIC_KEY \
+       RECAPTCHA_PRIVATE_KEY=$RECAPTCHA_PRIVATE_KEY
 ```
 
-##### Create database and redis
+##### Create database and Redis
 
 ```bash
 heroku addons:create heroku-postgresql:hobby-dev
