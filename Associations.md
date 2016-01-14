@@ -20,7 +20,13 @@ nano app/models/article.rb
 class Article < ActiveRecord::Base
   belongs_to :author
   ..
+```
+
+```bash
 nano app/models/author.rb
+```
+
+```bash
 class Author < ActiveRecord::Base
   has_many :articles
   ...
