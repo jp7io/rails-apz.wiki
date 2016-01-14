@@ -93,7 +93,7 @@ curl -H "Accept: application/json" \
 ```
 
 ```bash
-     {"title":["is too short (minimum is 10 characters)"]}...
+{"title":["is too short (minimum is 10 characters)"]}...
 ```
 
 ```bash
@@ -104,7 +104,7 @@ curl -H "Accept: application/json" \
 ```
 
 ```bash
-     {"id":2,"title":"Article Title","content":"Article Content"...
+{"id":2,"title":"Article Title","content":"Article Content"...
 ```
 
 ##### Add articles to Git
