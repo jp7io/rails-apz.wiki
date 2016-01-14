@@ -101,9 +101,11 @@ nano app/views/articles/_form.html.erb
     <%= f.collection_select(:author_id, Author.all, :id, :name, prompt: 'Select Author') %>
   </div>
 ...
+```
 
 ```bash
 nano app/views/articles/show.html.erb
+```
 
 ```erb
 ...
