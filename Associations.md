@@ -30,6 +30,9 @@ nano app/models/author.rb
 class Author < ActiveRecord::Base
   has_many :articles
   ...
+```
+
+```bash
 rake db:migrate
 ```
 
