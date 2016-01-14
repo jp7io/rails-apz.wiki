@@ -90,9 +90,11 @@ nano app/views/articles/index.html.erb
         <td><%= article.content %></td>
         <td><%= article.author.name if article.author %></td>
 ...
+```
 
 ```bash
 nano app/views/articles/_form.html.erb
+```
 
 ```erb
 ...
