@@ -90,6 +90,9 @@ curl -H "Accept: application/json" \
      http://localhost:3000/articles \
      --data "article[title]=A" \
      --data "article[content]=B"
+```
+
+```bash
      {"title":["is too short (minimum is 10 characters)"]}...
 ```
 
@@ -98,6 +101,9 @@ curl -H "Accept: application/json" \
      http://localhost:3000/articles \
      --data "article[title]=Article Title" \
      --data "article[content]=Article Content"
+```
+
+```bash
      {"id":2,"title":"Article Title","content":"Article Content"...
 ```
 
