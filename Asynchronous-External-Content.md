@@ -21,6 +21,12 @@ nano app/views/layouts/application.html.erb
 ...
 ```
 
+##### Get Open Weather API access
+
+```
+open http://openweathermap.org/appid#get
+```
+
 ##### Add data using JS
 
 ```bash
@@ -36,7 +42,7 @@ ready = function() {
 $(document).ready(ready);
 $(document).on('page:load', ready);
 function weather() {
-  url = 'http://api.openweathermap.org/data/2.5/weather?q=Sao_Paulo,br&units=metric'
+  url = 'http://api.openweathermap.org/data/2.5/weather?q=Sao_Paulo,br&units=metric&APPID=YOUR_API_ID'
   $.getJSON(url, function(data) {
     $('#weather').html('Sao Paulo: ' + data.main.temp + ' Celsius');
   });
