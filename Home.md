@@ -1,11 +1,11 @@
 # Rails Apz
 
-#### The guide to build a Rails app from a to z.
+#### The guide to build a Rails 4.2 app from a to z.
 
 * Live Demo: https://rails-apz.herokuapp.com
 * GitHub: https://github.com/jp7internet/rails-apz
 * Screenshots: https://github.com/jp7internet/rails-apz/wiki/Screenshots
-* Screencast: https://www.youtube.com/watch?v=_PiY0gUXAe8&list=PLFEMeqXSeh3xt7IN4kPUFAZYDUFuNqUBl
+* Screencast: https://www.youtube.com/watch?v=_PiY0gUXAe8&list=PLFEMeqXSeh3xt7IN4kPUFAZYDUFuNqUBl (portuguese only)
 
 #### Step-by-Step Guide
 
