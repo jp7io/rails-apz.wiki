@@ -7,7 +7,7 @@
 * Screenshots: https://github.com/jp7internet/rails-apz/wiki/Screenshots
 * Screencast: https://www.youtube.com/watch?v=_PiY0gUXAe8&list=PLFEMeqXSeh3xt7IN4kPUFAZYDUFuNqUBl (portuguese only)
 
-#### Step-by-Step Guide
+#### Step-by-Step Tutorial
 
 1. [Setup](https://github.com/jp7internet/rails-apz/wiki/Setup)
 1. [Basic CRUD](https://github.com/jp7internet/rails-apz/wiki/Basic-CRUD)
