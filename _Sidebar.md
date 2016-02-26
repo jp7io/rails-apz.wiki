@@ -1,6 +1,6 @@
 #### [Rais Apz](https://github.com/jp7internet/rails-apz/wiki)
 
-#### Step-by-Step Guide
+#### Step-by-Step Tutorial
 
 1. [Setup](https://github.com/jp7internet/rails-apz/wiki/Setup)
 1. [Basic CRUD](https://github.com/jp7internet/rails-apz/wiki/Basic-CRUD)
